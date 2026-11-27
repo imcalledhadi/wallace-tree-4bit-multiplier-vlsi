@@ -37,5 +37,5 @@ Multiplying two 4-bit inputs `A[3:0] × B[3:0]` generates 16 partial products re
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Kamran Khan** (`FA23-BCE-054`) · **Muhammad Affan** (`FA23-BCE-057`) · **Muhammad Ather Zaeem** (`FA23-BCE-059`)
