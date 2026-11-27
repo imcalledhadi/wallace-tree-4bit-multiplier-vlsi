@@ -18,7 +18,7 @@ Multiplying two 4-bit inputs `A[3:0] × B[3:0]` generates 16 partial products re
 ## ⚡ Critical Path & Logical Effort
 
 - **Critical Path:** `17 gate delays` (1 AND + 2 Stage-1 FA + 2 Stage-2 FA + 12 RCA carry chain)
-- **Logical Effort Sizing:** `4×` at RCA MSB FAs, `2×` at Stage-2 FAs, `1×` at Stage-1 FAs & AND gates → **~30–40% delay reduction** over uniform minimum sizing.
+- **Logical Effort Sizing:** `4×` at RCA MSB FAs, `2×` at Stage-2 FAs, `1×` at Stage-1 FAs & AND gates → **~30-40% delay reduction** over uniform minimum sizing.
 - **Proposed Literature-Informed Redesign:** 4:2 compressor + 20T transmission-gate FAs + 4-bit CLA cuts critical path to `~9 gate delays` (**~47% faster**) and FA transistor count by **~26%**.
 - **Tanner L-Edit Layout:** Cell-based placement with `Metal1` local routing, `Metal2` inter-stage carry buses, DRC, LVS, and parasitic extraction.
 
