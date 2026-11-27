@@ -26,16 +26,16 @@ Multiplying two 4-bit inputs `A[3:0] × B[3:0]` generates 16 partial products re
 
 | Component | Exact Version / Spec |
 | :--- | :--- |
-| **Tanner L-Edit** | 64-bit (Build `2019-May-14`) — binary `.tdb` / `.tdo` |
+| **Tanner L-Edit** | 64-bit (Build `2019-May-14`) - binary `.tdb` / `.tdo` |
 | **Process Technology** | `Generic 0.25um Technology` (`Generic 0.25um Process`, Microns) |
 | **Verification** | DRC, LVS, and RC Parasitic Extraction |
 
 ## 📂 Repository Contents
 
-- `layout/` — Tanner L-Edit database (`cep.tdb`, `cep.tdo`)
-- `docs/` — Full CEP Report (`CEP - Report.pdf`), schematics (`full_adder.png`, `half_adder.png`, `ripple_carry_adder.png`, `Wallace_tree.png`)
+- `layout/` - Tanner L-Edit database (`cep.tdb`, `cep.tdo`)
+- `docs/` - Full CEP Report (`CEP - Report.pdf`), schematics (`full_adder.png`, `half_adder.png`, `ripple_carry_adder.png`, `Wallace_tree.png`)
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Kamran Khan** (`FA23-BCE-054`) · **Muhammad Affan** (`FA23-BCE-057`) · **Muhammad Ather Zaeem** (`FA23-BCE-059`)
