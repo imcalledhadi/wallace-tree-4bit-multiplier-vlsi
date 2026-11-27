@@ -22,6 +22,14 @@ Multiplying two 4-bit inputs `A[3:0] × B[3:0]` generates 16 partial products re
 - **Proposed Literature-Informed Redesign:** 4:2 compressor + 20T transmission-gate FAs + 4-bit CLA cuts critical path to `~9 gate delays` (**~47% faster**) and FA transistor count by **~26%**.
 - **Tanner L-Edit Layout:** Cell-based placement with `Metal1` local routing, `Metal2` inter-stage carry buses, DRC, LVS, and parasitic extraction.
 
+## 🛠️ Software & Process Versions
+
+| Component | Exact Version / Spec |
+| :--- | :--- |
+| **Tanner L-Edit** | 64-bit (Build `2019-May-14`) — binary `.tdb` / `.tdo` |
+| **Process Technology** | `Generic 0.25um Technology` (`Generic 0.25um Process`, Microns) |
+| **Verification** | DRC, LVS, and RC Parasitic Extraction |
+
 ## 📂 Repository Contents
 
 - `layout/` — Tanner L-Edit database (`cep.tdb`, `cep.tdo`)
